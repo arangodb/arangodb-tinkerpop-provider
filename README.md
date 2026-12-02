@@ -2,7 +2,7 @@
 
 # ArangoDB TinkerPop Provider
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.arangodb/arangodb-tinkerpop-provider/badge.svg)](https://central.sonatype.com/artifact/com.arangodb/arangodb-tinkerpop-provider)
+[![Maven Central](https://img.shields.io/maven-central/v/com.arangodb/arangodb-tinkerpop-provider)](https://central.sonatype.com/artifact/com.arangodb/arangodb-tinkerpop-provider)
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/arangodb/arangodb-tinkerpop-provider/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/arangodb/arangodb-tinkerpop-provider/tree/main)
 
 Tinkerpop Provider for [ArangoDB](https://www.arangodb.com/).
