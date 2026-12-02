@@ -234,12 +234,13 @@ workflows:
               args:
                 - '-Dtest.ssl'
 
-  sonar:
-    when:
-      not: <<pipeline.parameters.docker-img>>
-    jobs:
-      - sonar:
-          name: sonar
+#  FIXME: DE-1286
+#  sonar:
+#    when:
+#      not: <<pipeline.parameters.docker-img>>
+#    jobs:
+#      - sonar:
+#          name: sonar
 
   test-adb-topology:
     when: <<pipeline.parameters.docker-img>>
